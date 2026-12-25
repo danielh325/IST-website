@@ -1,13 +1,13 @@
-<!DOCTYPE html.>
+<!DOCTYPE html>
 <html lang="en">
 
 <!--------head--------->
   
 <head>
   <meta charset="UTF-8">
-  <meta name="viewpoint" content="with=device-width, initial scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Home - International School of Tanganyika</title>
-  <link rel="icon" href="https://lh6.googleusercontent.com/a1nMITo9Sf86rEHUpu4vu8YDynimo8YafM_bw47g5D5kUZgmEnBnrZ8izRxRahJcelnbU60UOLLPIaHblCKqXaHfJZYJ">
+  <link rel="icon" href="logo.png">
   <link rel="stylesheet" href="Home.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" 
   integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="mobile.css">
 </head>
 
 <!---------body----------->
@@ -33,29 +34,29 @@
 
   <section class="header">
     <nav data-aos="fade-in" data-aos-duration="700">
-      <a href="Home.html"><image class="logoimage" src= "istlogo.png"></image></a>
+      <a href="index.html"><image class="logoimage" src= "istlogo.png"></image></a>
       <div class="nav-links" data-aos="fade-in" data-aos-duration="200">
         <ul>
           <li><a href="About us.html" class="About us">About us</a> 
             <div class="sub-menu-1">
               <ul>
-                <li><a href="#">Welcome to IST</a></li>
-                <li><a href="#">Governing Board</a></li>
-                <li><a href="#">Our vision</a></li>
-                <li><a href="#">School Performance</a></li>
-                <li><a href="#">Strategic Plan</a></li>
-                <li><a href="#">History</a></li>
-                <li><a href="#">Parent Handbooks</a></li>
-                <li><a href="#">Facilities At a Glance</a></li>
-                <li><a href="#">IST COVID 19</a></li>
-                <li><a href="#">Working At IST</a></li>
+                <li>Welcome to IST</li>
+                <li>Governing Board</li>
+                <li>Our vision</li>
+                <li>School Performance</li>
+                <li>Strategic Plan</li>
+                <li>History</li>
+                <li>Parent Handbooks</li>
+                <li>Facilities At a Glance</li>
+                <li>IST COVID 19</li>
+                <li>Working At IST</li>
               </ul>
             </div>
           </li>
-          <li><a href="">Learning</a></li>
-          <li><a href="">Admissions</a></li>
-          <li><a href="">Community</a></li>
-          <li><a href="">School life</a></li>
+          <li><a href="#learning">Learning</a></li>
+          <li><a href="#admissions">Admissions</a></li>
+          <li><a href="#contact">Community</a></li>
+          <li><a href="#campus">School life</a></li>
         </ul>
       </div>
     </nav>
@@ -63,7 +64,7 @@
   <div class="text-box" data-aos="fade-in" data-aos-duration="700">
       <h1><b>WELCOME TO</b></h1>
       <h2>International School of Tanganyika</h2>
-      <a href="" class="visitus">Visit us to learn more</a>
+      <a href="#contact" class="visitus">Visit us to learn more</a>
     </div>
 
   </section>
@@ -98,7 +99,7 @@
 
 <!--course--->
 
-  <div class="ib" data-aos="fade-left" data-aos-duration="700">
+  <div class="ib" id="learning" data-aos="fade-left" data-aos-duration="700">
     <div class="explain">
     <h1>Learning And Academics</h1>
     <p>IST has a long history (almost 40 years) of educating and graduating students with an IB Diploma. As a fully
@@ -108,15 +109,15 @@
     
     <div class="images">
       <div class="images-col">
-        <a href=""><img class="images" src="https://www.istafrica.com/uploaded/home_photos_2021/icons/pyp-programme-logo-en.png"></a>
+        <div class="programme">Primary Years Programme</div>
       <h2>Age 3 - Grade 5</h2>
       </div>
       <div class="images-col">
-        <a href=""><img class="images" src="https://www.istafrica.com/uploaded/home_photos_2021/icons/myp-programme-logo-en.png" ></a>
+        <div class="programme">Middle Years Programme</div>
       <h2>Grade 6 - 10</h2>
     </div>
       <div class="images-col"> 
-        <a href=""><img class="images" src="https://www.istafrica.com/uploaded/home_photos_2021/icons/dp-programme-logo-en.png"></a>
+        <div class="programme">Diploma Programme</div>
       <h2>Grade 11 - 12</h2>
     </div>
     </div>
@@ -126,20 +127,20 @@
 
 <!--admission--->
 
-  <section class="admission" data-aos="fade-right" data-aos-duration="700">
+  <section class="admission" id="admissions" data-aos="fade-right" data-aos-duration="700">
     <h1>Admissions  at  IST</h1>
     <p>Your child can experience the benefit of an education that academically challenging and personally rewarding. IST offers them access to an international, world-class faculty in the best facilities in Dar es Salaam.</p>
   <div class="moving-buttons">
-    <a href="" class="inquire"><button type="button"><span></span>Inquire</button></a>
-    <a href="" class="visit"><button type="button"><span></span>Visit</button></a>
-    <a href="" class="apply"><button type="button"><span></span>Apply</button></a>
+    <a href="#contact" class="inquire"><button type="button"><span></span>Inquire</button></a>
+    <a href="#contact" class="visit"><button type="button"><span></span>Visit</button></a>
+    <a href="#contact" class="apply"><button type="button"><span></span>Apply</button></a>
   </div>
   </section>
 
 <!--facilities--->
 
   
-  <section class="campus" data-aos="fade-down" data-aos-duration="800" >
+  <section class="campus" id="campus" data-aos="fade-down" data-aos-duration="800" >
     <h1>Facilities</h1>
     <p>Students enjoy two beautiful campuses -- one for Primary and one for Secondary. Both campus has feature park-like settings, collaborative learning spaces(including science labs, art rooms, music recording room), swimming pools, and more.</p>
     
@@ -155,7 +156,7 @@
       
       <div class="campus-col" data-aos="fade-down" data-aos-duration="1000" style="position: relative;">
       <img src= "https://images.squarespace-cdn.com/content/v1/5e1aff07dce55f319aa56bea/1579278054106-T3HGTUF1CDPXK44BNWKJ/DSC_0053_00_retusche+hintergrund.jpg?format=750w">
-      <a class="click">Click to explore</a>
+      <a class="click" href="Aboutus.html">Click to explore</a>
     </div>
       
     <div class="campus-col" data-aos="slide-left" data-aos-duration="1000">
@@ -177,7 +178,7 @@
 
 
 
-  <main role="main" class="site-main">
+  <main role="main" id="contact" class="site-main">
     <header aria-labelledby="page-title" class="clearfix site-main-header">
       <div class="container">
         <h1 id="page-title">Contact our school</h1>
@@ -190,7 +191,7 @@
           <div class="clearfix">
             <div class="col-1-2">
               <h2 class="section-header">Leave A Message</h2>
-              <form role="form" class="clearfix">
+              <form class="clearfix" onsubmit="event.preventDefault(); document.getElementById('form-note').hidden = false;">
                 <label>Your Name</label>
                 <input type="text" placeholder="Full Name" class="input-error" />
                 <label>Your Email</label>
@@ -446,20 +447,21 @@
                 <label>Issue Details</label>
                 <textarea placeholder="How can we help you?"></textarea>
                 <input type="submit" value="Submit Message" class="button button-primary float-right" />
+                <p id="form-note" role="status" hidden>This is a student design project, so nothing was sent. To reach the school, use the email addresses below.</p>
               </form>
               
             </div>
             <div class="map">
               <p><b>Our location</b></p>
               <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3962.0846207777076!2d39.275609714785!3d-6.7595356679780005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x185c4c5513347397%3A0xb4384cf192c6bfc4!2sInternational%20School%20Of%20Tanganyika!5e0!3m2!1sen!2stz!4v1656264435485!5m2!1sen!2stz" 
-              width="630" height="400" style="border:0;" allowfullscreen="" loading="fast" referrerpolicy="no-referrer-when-downgrade"></iframe>
+              width="630" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
             
             </div>
           </div>
         </div>
       </div>
     </section>
-    <div class="site-main-background" arai-hidden="true"></div>
+    <div class="site-main-background" aria-hidden="true"></div>
   </main>
 
 <!--footer-->
@@ -511,20 +513,20 @@
         <div class="footer-col">
           <h4>Find us</h4>
           <ul>
-            <li><a href="#">PO Box 2651</a></li>
-            <li><a href="#">United Nations Road</a></li>
-            <li><a href="#">Dar es Salaam</a></li>
-            <li><a href="#">Tanzania</a></li>
+            <li>PO Box 2651</li>
+            <li>United Nations Road</li>
+            <li>Dar es Salaam</li>
+            <li>Tanzania</li>
           </ul>
         </div>
         <div class="footer-col">
           <h4>Contact us</h4>
           <ul>
-            <li><a href="">Tel</a></li>
-            <li><a href="#"> +255-(0)684-228-882/3</a></li>
-            <li><a href="#"> +255-(0)658-228-883/5</a></li>
-            <li><a href="">Email</a></li>
-            <li><a href="#">Fax: +255-22-215-2077</a></li>
+            <li>Tel</li>
+            <li> +255-(0)684-228-882/3</li>
+            <li> +255-(0)658-228-883/5</li>
+            <li>Email</li>
+            <li>Fax: +255-22-215-2077</li>
             <li><a href="mailto:elementary@istafrica.com">elementary@istafrica.com</a></li>
             <li><a href="mailto:secondary@istafrica.com">secondary@istafrica.com</a></li>
           </ul>
@@ -532,19 +534,19 @@
         <div class="footer-col">
           <h4>Useful links</h4>
           <ul>
-            <li><a href="#">Join IST</a></li>
-            <li><a href="#">Contact IST</a></li>
-            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#admissions">Join IST</a></li>
+            <li><a href="#contact">Contact IST</a></li>
+            <li><a href="https://www.istafrica.com/">Official IST website</a></li>
           </ul>
         </div>
         <div class="footer-col"><div class="social-links">
           <h4>follow us</h4>
           <ul>
-              <a href="#"><i class="fab fa-facebook-f"></i></a>
-              <a href="#"><i class="fab fa-twitter"></i></a>
-              <a href="#"><i class="fab fa-instagram"></i></a>
-              <a href="#"><i class="fab fa-linkedin"></i></a>
-              <a href="#"><i class="fab fa-youtube"></i></a>
+              <a href="https://www.facebook.com/istafrica" target="_blank" rel="noopener" aria-label="IST on Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="https://twitter.com/istafrica" target="_blank" rel="noopener" aria-label="IST on Twitter"><i class="fab fa-twitter"></i></a>
+              <a href="https://www.instagram.com/istafrica/" target="_blank" rel="noopener" aria-label="IST on Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="https://www.linkedin.com/school/international-school-of-tanganyika/" target="_blank" rel="noopener" aria-label="IST on Linkedin"><i class="fab fa-linkedin"></i></a>
+              <a href="https://www.youtube.com/channel/UCdg3RpOTsH-8LZYfx4LlPDA" target="_blank" rel="noopener" aria-label="IST on Youtube"><i class="fab fa-youtube"></i></a>
             </ul>
           </div>
         </div>
