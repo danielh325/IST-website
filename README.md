@@ -4,27 +4,22 @@
 
 **One of my first web projects: a school homepage in plain HTML and CSS**
 
-<img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white">
-<img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white">
+[Eunchan Hwang](https://eunchan.dev) · 2023
 
-[Live site](https://danielh325.github.io/ist/) · [Portfolio](https://danielh325.github.io/eunchan/)
+<a href="https://danielh325.github.io/ist/"><img alt="Live site: danielh325.github.io/ist" src="https://img.shields.io/badge/Live%20site-danielh325.github.io%2Fist-0B4F8A?style=flat-square"></a>
 
 <img src="docs/preview.png" alt="IST school homepage" width="100%">
 
 </div>
 
-## Overview
+**In short:** a multi-page school homepage I built to learn page layout, navigation and responsive styling. It is a student project, not the school's official website.
 
-A multi-page school homepage from 2023. I used it to learn page layout, navigation and responsive styling. It is a student project, not the school's official website.
+**Built with** HTML · CSS
 
 ## Highlights
 
-- Home and About Us pages with shared navigation.
+- Six pages with shared navigation: home, about, academics, people, facilities and affiliations.
 - Scroll animations with the AOS library, and no framework or build step.
-
-## Tech stack
-
-HTML5 · CSS3
 
 ## Getting started
 
@@ -37,20 +32,23 @@ open index.html
 ## Project structure
 
 ```
-index.html, Home.css              home page
-About us.html, About us.css       About Us page
+index.html, Home.css           home page
+About us.html, About us.css    About Us page
+About us/                      academics, people, facilities and affiliations
+mobile.css                     phone layout
 ```
 
 ## Limitations
 
-Kept as an early example of my work and no longer updated. Some menu links point to pages I never built.
+Kept as an early example of my work and no longer updated.
 
 ---
 
 <div align="center">
 
-**Eunchan (Daniel) Hwang** · BME + CS at Duke
+Questions or bugs? [Open an issue](https://github.com/danielh325/IST-website/issues). If this helped you, a star helps others find it.
 
-[Portfolio](https://danielh325.github.io/eunchan/) · [GitHub](https://github.com/danielh325) · [LinkedIn](https://www.linkedin.com/in/eunchan-hwang) · [Google Scholar](https://scholar.google.com/citations?user=YrZVmdQAAAAJ) · [Email](mailto:eunchan.hwang@duke.edu)
+**[Eunchan Hwang](https://eunchan.dev)** · BME + CS at Duke<br>
+[GitHub](https://github.com/danielh325) · [LinkedIn](https://www.linkedin.com/in/eunchan-hwang) · [Google Scholar](https://scholar.google.com/citations?user=YrZVmdQAAAAJ) · [Email](mailto:eunchan.hwang@duke.edu)
 
 </div>
